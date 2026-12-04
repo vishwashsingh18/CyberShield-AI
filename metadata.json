@@ -1,0 +1,6 @@
+{
+  "name": "CyberShield",
+  "description": "Think Before You Click. Stay Ahead of Threats. An interactive cybersecurity awareness, digital safety education, and threat-simulation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
